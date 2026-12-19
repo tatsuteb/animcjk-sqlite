@@ -1,0 +1,17 @@
+{
+  "name": "animcjk-sqlite",
+  "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.12" },
+  "scripts": {
+    "fetch": "node src/fetch.ts",
+    "build": "node src/build.ts",
+    "verify": "node src/verify.ts",
+    "test": "node --test test/*.test.ts",
+    "package": "npm run check && node src/package.ts",
+    "check": "tsc --noEmit && npm test && npm run build && npm run verify"
+  },
+  "devDependencies": {"@types/node":"24.13.3","typescript":"5.9.3"}
+}
